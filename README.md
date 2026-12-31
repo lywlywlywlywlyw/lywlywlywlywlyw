@@ -1,4 +1,4 @@
-# Hi, I'm 刘一苇 Yiwei Liu (lywlywlywlywlyw) 👋
+# Hi, I'm lywlywlywlywlyw 👋
 
 🎓 **M.S. in Artificial Intelligence & Adaptive Systems, Sussex AI Institute** (University of Sussex) · Dean's Medal
 🥈 **Kaggle Expert** — 1× Silver, 3× Bronze · rank 521 / 231,409
