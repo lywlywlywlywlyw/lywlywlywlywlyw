@@ -22,3 +22,22 @@ sling doubles as a living experiment in running an OSS community under bot press
 
 [![sling issues](https://img.shields.io/github/issues/lywlywlywlywlyw/sling?label=sling%20open%20issues)](https://github.com/lywlywlywlywlyw/sling/issues)
 [![sling stars](https://img.shields.io/github/stars/lywlywlywlywlyw/sling?style=social)](https://github.com/lywlywlywlywlyw/sling/stargazers)
+
+---
+
+## ✅ Merged open-source contributions
+
+| Project | PR | What |
+|---|---|---|
+| AndriiShramko/shramko-analog-fpv-link | [#389](https://github.com/AndriiShramko/shramko-analog-fpv-link/pull/389) | Picture gallery: mark recordings with no usable frame, refuse a file output name — with a regression test that fails on the old code (`1c52cd3`) |
+| Tejo0507/anyface | [#243](https://github.com/Tejo0507/anyface/pull/243) | Document CLI exit codes, including a finding you will not find in the docs: `--completion tcsh` exits 1, not 2 (`29f7eb2`) |
+
+## 🔄 Open, waiting for review
+
+| Project | PR | What |
+|---|---|---|
+| datawhalechina/hello-agents | [#1131](https://github.com/datawhalechina/hello-agents/pull/1131) | Extra15: what a 3700-line coding agent taught me about agent pitfalls |
+| datawhalechina/hello-agents | [#1133](https://github.com/datawhalechina/hello-agents/pull/1133) | Extra16: twelve agent interview questions (hallucination / context / permissions / memory) with 45 figures |
+| S3DFX-CYBER/FindMyGSoC | [#2207](https://github.com/S3DFX-CYBER/FindMyGSoC/pull/2207) | Precache privacy.html in the service worker (CodeRabbit: minimal merge risk, SonarCloud quality gate passed) |
+| anpawo/video-code | [#502](https://github.com/anpawo/video-code/pull/502) | Regression test: `ThereAndBackWithPause` holds its peak |
+| sis-inf/ChuspaCalc | [#2678](https://github.com/sis-inf/ChuspaCalc/pull/2678) | Test coverage for weighted mean statistics |
