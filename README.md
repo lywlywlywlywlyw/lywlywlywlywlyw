@@ -29,6 +29,5 @@ sling doubles as a living experiment in running an OSS community under bot press
 
 Here are my recent merged contributions to other projects.
 
-- [sling](https://github.com/lywlywlywlywlyw/sling) · [#27](https://github.com/lywlywlywlywlyw/sling/pull/27) — as the maintainer, reviewed and merged the first community contribution (a one-line error for invalid grep_file patterns)
 - [shramko-analog-fpv-link](https://github.com/AndriiShramko/shramko-analog-fpv-link) · [#389](https://github.com/AndriiShramko/shramko-analog-fpv-link/pull/389) — Picture gallery now says when a recording gave no picture, and refuses an output name that is already a file
 - [anyface](https://github.com/Tejo0507/anyface) · [#243](https://github.com/Tejo0507/anyface/pull/243) — Documented the CLI exit codes, including a finding missing from the docs: `--completion tcsh` exits 1, not 2
