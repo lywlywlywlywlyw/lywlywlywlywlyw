@@ -1,6 +1,6 @@
-# Hi, I'm lywlywlywlywlyw 👋
+# Hi, I'm Evan 👋
 
-🎓 **M.S. in Artificial Intelligence & Adaptive Systems, Sussex AI Institute** (University of Sussex) · Dean's Medal
+🎓 **M.S. in Artificial Intelligence & Adaptive Systems, Sussex AI Institute**· Dean's Medal
 🥈 **Kaggle Expert** — 1× Silver, 3× Bronze · rank 521 / 231,409
 📍 Hangzhou, China · [Homepage](https://lywlywlywlywlyw.github.io/) · [CV](https://lywlywlywlywlyw.github.io/cv.html) · [Blog](https://lywlywlywlywlyw.github.io/blog.html)
 
